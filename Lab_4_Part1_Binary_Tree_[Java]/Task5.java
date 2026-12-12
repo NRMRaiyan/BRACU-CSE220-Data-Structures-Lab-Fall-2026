@@ -9,7 +9,23 @@ public class Task5 {
             // TO DO
             // you'll need to typecast Object into Integer
             // in order to use > or < operators
-            return null;
+            if(root == null){
+                return 0;
+            }
+
+            int max = (Integer)root.elem;
+            Integer leftMax = maxTree(root.left);
+            Integer rightMax = maxTree(root.right);
+
+            if(leftMax > max){
+                max = leftMax;
+            }
+
+            if(rightMax > max){
+                max = rightMax;
+            }
+
+            return max;
         }
         //============================================================================
 
