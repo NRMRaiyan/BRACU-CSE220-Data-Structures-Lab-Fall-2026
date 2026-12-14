@@ -91,20 +91,27 @@ public class BinarySearchTreeTester {
         // TO DO
         // CONSTRUCT THE REST OF THE TREE ON YOUR OWN FROM 
         // THE EXAMPLE SHOWN IN THE QUESTION
+        root.left.left.left = new BSTNode(6);
+        root.left.right = new BSTNode(12);
+        root.right = new BSTNode(25);
+        root.right.left = new BSTNode(20);
+        root.right.left.left = new BSTNode(18);
+        root.right.left.right = new BSTNode(22);
+        root.right.right = new BSTNode(30);
 
         // Once the you're done creating the tree then uncomment the following lines
         
-        // System.out.println("::Given Binary Tree::");
-        // BSTPrinter.printNode(root);
-        // System.out.println("--------------------------------------------------");
+        System.out.println("::Given Binary Tree::");
+        BSTPrinter.printNode(root);
+        System.out.println("--------------------------------------------------");
         
-        // //First test case is already written for you so, don' change it
-        // String t2 = "Task#2 Test#1";
-        // System.out.println(":Expected Output: LCA(6,12)=10");
-        // Integer out = Task2.lowestCommonAncestor(root,6,12);
-        // System.out.println(":  Your Output  : LCA(6,12)="+out);
-        // if(out==null || out!=10) failedPrint(t2);
-        // else successPrint(t2);
+        //First test case is already written for you so, don' change it
+        String t2 = "Task#2 Test#1";
+        System.out.println(":Expected Output: LCA(6,12)=10");
+        Integer out = Task2.lowestCommonAncestor(root,6,12);
+        System.out.println(":  Your Output  : LCA(6,12)="+out);
+        if(out==null || out!=10) failedPrint(t2);
+        else successPrint(t2);
         
         // //Write the rest of the test cases yourself
         
