@@ -8,6 +8,15 @@ public class Task2 {
     // You'll need to find the lowest common ancestor of them and return it
     public static Integer lowestCommonAncestor( BSTNode root, Integer x, Integer y ){
         // TO DO
+        while (root != null) {
+            if(x > root.elem && y > root.elem){
+                root = root.right;
+            }else if (x < root.elem && y < root.elem) {
+                root = root.left;
+            }else{
+                return root.elem;
+            }
+        }
         return null; //remove this line
     }
     //==================================================

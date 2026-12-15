@@ -34,8 +34,8 @@ public class BinarySearchTreeTester {
         // CONSTRUCT THE REST OF THE TREE ON YOUR OWN FROM 
         // THE EXAMPLE SHOWN IN THE QUESTION
         root.left.left.left = new BSTNode(-6);
-        root.right = new BSTNode(35);
-        root.right.left = new BSTNode(20);
+        root.left.right = new BSTNode(35);
+        root.left.right.left = new BSTNode(20);
         root.left.right.right = new BSTNode(50);
         root.right = new BSTNode(66);
         root.right.left = new BSTNode(58);
@@ -103,7 +103,7 @@ public class BinarySearchTreeTester {
         out = Task1.inOrderPred(root, -6);
         System.out.println(":Expected Output: null");
         System.out.println(":  Your Output  : "+out);
-        if(out==null || out!=null) failedPrint(t1);
+        if(out!=null) failedPrint(t1);
         else successPrint(t1);
 
         System.out.println("------------------------------");
@@ -158,7 +158,7 @@ public class BinarySearchTreeTester {
         // // TO DO
         t2 = "Task#2 Test#3";
         System.out.println(":Expected Output: LCA(18,22)=20");
-        out = Task2.lowestCommonAncestor(root,20,6);
+        out = Task2.lowestCommonAncestor(root,18,22);
         System.out.println(":   Your Output : LCA(18,22)="+out);
         if(out == null || out != 20) failedPrint(t2);
         else successPrint(t2);

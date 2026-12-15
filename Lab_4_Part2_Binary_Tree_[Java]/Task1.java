@@ -7,7 +7,11 @@ public class Task1 {
     // You'll need to find the max of the BST and return it
     public static Integer maxOfBST( BSTNode root ){
         // TO DO
-        return null; //remove this line
+        while (root.right != null) {
+            root = root.right;
+        }
+
+        return root.elem; //remove this line
     }
     //==================================================
 
@@ -17,7 +21,18 @@ public class Task1 {
     // You'll need to find the max of the BST and return it
     public static Integer inOrderPred( BSTNode root, Integer x ){
         // TO DO
-        return null; //remove this line
+        Integer pred = null;
+
+        while (root != null) {
+            if(x > root.elem){
+                pred = root.elem;
+                root = root.right;
+            }else{
+                root = root.left;
+            }
+        }
+
+        return pred; //remove this line
     }
     //==================================================
 }

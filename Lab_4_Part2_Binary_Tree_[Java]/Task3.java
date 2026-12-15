@@ -10,7 +10,27 @@ public class Task3 {
     // return the path as a String
     public static String findPath( BSTNode root, Integer key ){
         // TO DO
-        return null; //remove this line
+        String s = "";
+
+        while (root != null) {
+            s += root.elem;
+
+            if (root.elem.equals(key)) {
+                return s;
+            }
+
+            if (key < root.elem) {
+                root = root.left;
+            }else{
+                root = root.right;
+            }
+
+            if (s != null) {
+                s += " ";
+            }
+        }
+
+        return "No Path Found"; //remove this line
     }
     //============================================================================
 
