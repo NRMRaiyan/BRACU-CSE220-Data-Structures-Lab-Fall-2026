@@ -143,19 +143,47 @@ public class BinarySearchTreeTester {
         
         // //Write the rest of the test cases yourself
         
-        // System.out.println("------------------------------");
+        System.out.println("------------------------------");
         // // Test Case 2 (20,6)
         // // TO DO
-        // System.out.println("------------------------------");
+        t2 = "Task#2 Test#2";
+        System.out.println(":Expected Output: LCA(6,12)=15");
+        out = Task2.lowestCommonAncestor(root,20,6);
+        System.out.println(":   Your Output : LCA(6,12)="+out);
+        if(out == null || out != 15) failedPrint(t2);
+        else successPrint(t2);
+
+        System.out.println("------------------------------");
         // // Test Case 3 (18,22)
         // // TO DO
-        // System.out.println("------------------------------");
+        t2 = "Task#2 Test#3";
+        System.out.println(":Expected Output: LCA(18,22)=20");
+        out = Task2.lowestCommonAncestor(root,20,6);
+        System.out.println(":   Your Output : LCA(18,22)="+out);
+        if(out == null || out != 20) failedPrint(t2);
+        else successPrint(t2);
+
+        System.out.println("------------------------------");
         // // Test Case 4 (20,25)
         // // TO DO
-        // System.out.println("------------------------------");
+        t2 = "Task#2 Test#4";
+        System.out.println(":Expected Output: LCA(20,25)=25");
+        out = Task2.lowestCommonAncestor(root,20,25);
+        System.out.println(":   Your Output : LCA(20,25)="+out);
+        if(out == null || out != 25) failedPrint(t2);
+        else successPrint(t2);
+
+        System.out.println("------------------------------");
         // // Test Case 5 (10,12)
         // // TO DO
-        // System.out.println("------------------------------");
+        t2 = "Task#2 Test#5";
+        System.out.println("Expected Output: LCA(10,12)=10");
+        out = Task2.lowestCommonAncestor(root, 10,12);
+        System.out.println(":   Your Output : LCA(10,12)="+out);
+        if(out == null || out!=10) failedPrint(t2);
+        else successPrint(t2);
+
+        System.out.println("------------------------------");
     }
     
     public static void task3(){
