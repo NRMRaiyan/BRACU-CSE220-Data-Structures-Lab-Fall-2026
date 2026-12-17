@@ -9,7 +9,19 @@ public class Task6 {
     // You can use extra helper private static methods with extra extra params as per need
     public static Integer subtractSummation( BTNode root ){
         //TO DO
-        return null; //remove this line once ready
+        if(root == null){
+            return 0;
+        }
+
+        return sumTree(root.left) - sumTree(root.right); //remove this line once ready
+    }
+
+    public static Integer sumTree(BTNode root){
+        if (root == null) {
+            return 0;
+        }
+
+        return (Integer)root.elem + sumTree(root.left) + sumTree(root.right);
     }
     //============================================================================
 
