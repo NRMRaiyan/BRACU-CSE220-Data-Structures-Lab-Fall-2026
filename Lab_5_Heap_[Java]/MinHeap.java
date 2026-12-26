@@ -18,6 +18,10 @@ public class MinHeap {
         */
 
         // TODO: Implement insert method
+        if (size >= capacity) {
+            System.out.println("Heap is full.");
+            return;
+        }
     }
 
     public Integer extractMin() {
