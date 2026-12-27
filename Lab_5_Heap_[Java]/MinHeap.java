@@ -97,6 +97,25 @@ public class MinHeap {
          Move element down by comparing with children
         */
         // TODO: Implement heapify down
+        while (index * 2 <= size) {
+            int leftIndex = index * 2;
+            int rightIndex = index * 2 + 1;
+            int smallestIndex = leftIndex;
+
+            if (rightIndex < size && heap[rightIndex] < heap[leftIndex]) {
+                smallestIndex = rightIndex;
+            }
+
+            if (heap[index] > heap[smallestIndex]) {
+                int temp = heap[index];
+                heap[index] = heap[smallestIndex];
+                heap[smallestIndex] = temp;
+
+                index = smallestIndex;
+            }else{
+                break;
+            }
+        }
     }
 
     public boolean isEmpty(){
