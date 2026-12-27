@@ -39,6 +39,21 @@ public class MinHeap {
          5. Heapify down
         */
         // TODO: Implement extraction logic
+        if (size == 0) {
+            return null;
+        }
+
+        Integer minimum = heap[1];
+
+        heap[1] = heap[size];
+        heap[size] = null;
+        size--;
+
+        if (size > 0) {
+            heapifyDown(1);
+        }
+
+        return minimum;
     }
 
     public Integer peek() {
@@ -48,6 +63,11 @@ public class MinHeap {
          2. Return root value
         */
        // TODO: Implement peek
+       if (size == 0) {
+        return null;
+       }
+
+       return heap[1];
     }
 
     // --------------------------
