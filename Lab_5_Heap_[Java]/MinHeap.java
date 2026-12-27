@@ -126,4 +126,28 @@ public class MinHeap {
 
         return false;
     }
+
+
+    public static outPlaceHeapsort(int [] array){
+        MinHeap hMin = new MinHeap(array.length);
+
+        for(int i = 0; i < array.length; i++){
+            hMin.insert(array[i]);
+        }
+
+        for(int i = 0; i < array.length; i++){
+            array[i] = hMin.extractMin();
+        }
+    }
+
+    //need to submit
+    public int [] getHeapArray(){
+        int [] result = new int[size];
+
+        for(int i = 0; i <= size; i++){
+            result[i - 1] = heap[i];
+        }
+
+        return result;
+    }
 }
