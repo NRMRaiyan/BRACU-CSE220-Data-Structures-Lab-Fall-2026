@@ -92,31 +92,33 @@ public class MinHeap {
             }
         }
     }
+    
+
     private void heapifyDown(int index) {
-        /*
-         Move element down by comparing with children
-        */
-        // TODO: Implement heapify down
-        while (index * 2 <= size) {
-            int leftIndex = index * 2;
-            int rightIndex = index * 2 + 1;
-            int smallestIndex = leftIndex;
 
-            if (rightIndex < size && heap[rightIndex] < heap[leftIndex]) {
-                smallestIndex = rightIndex;
-            }
+    while (index * 2 <= size) {
 
-            if (heap[index] > heap[smallestIndex]) {
-                int temp = heap[index];
-                heap[index] = heap[smallestIndex];
-                heap[smallestIndex] = temp;
+        int leftIndex = index * 2;
+        int rightIndex = index * 2 + 1;
+        int smallestIndex = leftIndex;
 
-                index = smallestIndex;
-            }else{
-                break;
-            }
+        if (rightIndex <= size && heap[rightIndex] <= heap[leftIndex]) {
+            smallestIndex = rightIndex;
+        }
+
+        if (heap[index] > heap[smallestIndex]) {
+
+            int temp = heap[index];
+            heap[index] = heap[smallestIndex];
+            heap[smallestIndex] = temp;
+
+            index = smallestIndex;
+
+        } else {
+            break;
         }
     }
+}
 
     public boolean isEmpty(){
         // TODO: Implement isEmpty
@@ -128,7 +130,7 @@ public class MinHeap {
     }
 
 
-    public static outPlaceHeapsort(int [] array){
+    public static void outPlaceHeapsort(int [] array){
         MinHeap hMin = new MinHeap(array.length);
 
         for(int i = 0; i < array.length; i++){
@@ -144,7 +146,7 @@ public class MinHeap {
     public int [] getHeapArray(){
         int [] result = new int[size];
 
-        for(int i = 0; i <= size; i++){
+        for(int i = 1; i <= size; i++){
             result[i - 1] = heap[i];
         }
 
